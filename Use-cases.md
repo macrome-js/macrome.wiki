@@ -19,8 +19,10 @@ If you've worked with index files like these you'll know that keeping them up to
 
 ```js
 const {basename} = require('path');
+
 module.exports = {
   include: ['routes/*.js'],
+
   async reduce(api, mappings) {
     await api.write(
       'routes/index.js',
